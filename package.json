@@ -1,0 +1,15 @@
+{
+  "name": "leevelop-delivery-engine",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/adapter-github"
+  ],
+  "scripts": {
+    "typecheck": "npm -w @leevelop/delivery-engine-core run typecheck && npm -w @leevelop/delivery-engine-adapter-github run typecheck",
+    "build": "npm -w @leevelop/delivery-engine-core run build && npm -w @leevelop/delivery-engine-adapter-github run build",
+    "clean": "npm -w @leevelop/delivery-engine-core run clean && npm -w @leevelop/delivery-engine-adapter-github run clean",
+    "test": "echo \"hook tests here later\""
+  }
+}

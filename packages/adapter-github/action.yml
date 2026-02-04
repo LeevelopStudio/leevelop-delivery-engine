@@ -1,0 +1,28 @@
+name: leevelop-delivery-engine
+description: Generate a delivery plan (phases + publish) and expose outputs for GitHub Actions
+runs:
+  using: node20
+  main: dist/index.js
+
+outputs:
+  runtime:
+    description: Detected runtime
+  runtime_version:
+    description: Resolved runtime version
+  working_directory:
+    description: Working directory
+  plan_json:
+    description: Full plan JSON
+
+  cmd_pre_install:
+    description: Commands for PRE-INSTALL phase
+  cmd_install:
+    description: Commands for INSTALL phase
+  cmd_pre_build:
+    description: Commands for PRE-BUILD phase
+  cmd_build:
+    description: Commands for BUILD phase
+  cmd_test:
+    description: Commands for TEST phase
+  cmd_publish:
+    description: Commands for PUBLISH phase
